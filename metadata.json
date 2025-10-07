@@ -1,0 +1,8 @@
+{
+  "name": "ConnectSphere Meetings",
+  "description": "A modern, simple web application for online video meetings, featuring user management, meeting creation, and real-time audio/video communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
